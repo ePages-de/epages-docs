@@ -6049,11 +6049,11 @@
       },
       "header" : [ {
         "key" : "Content-Type",
-        "value" : "application/vnd.hal+json",
+        "value" : "application/hal+json",
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"_id\" : \"d206626c-0c94-4d8b-a5fa-09e4d6f3e1ab\",\n  \"fileName\" : \"invoice_10013.pdf\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"82432abcc2997929f80c567f1664788965df8f8f\",\n  \"length\" : 11967,\n  \"mediaType\" : \"application/pdf\",\n  \"relativeDownloadUrl\" : \"invoice_10013.pdf?hash=82432abcc2997929f80c567f1664788965df8f8f\",\n  \"relativeUrl\" : \"invoice_10013.pdf?hash=82432abcc2997929f80c567f1664788965df8f8f\"\n}",
+      "body" : "{\n  \"_id\" : \"a77bfeb2-d45c-4e3d-b47e-9444527b014c\",\n  \"fileName\" : \"invoice_10013.pdf\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"82432abcc2997929f80c567f1664788965df8f8f\",\n  \"length\" : 11967,\n  \"mediaType\" : \"application/pdf\",\n  \"relativeDownloadUrl\" : \"invoice_10013.pdf?hash=82432abcc2997929f80c567f1664788965df8f8f\",\n  \"relativeUrl\" : \"invoice_10013.pdf?hash=82432abcc2997929f80c567f1664788965df8f8f\"\n}",
       "code" : 201
     } ]
   }, {
@@ -6132,11 +6132,11 @@
       },
       "header" : [ {
         "key" : "Content-Type",
-        "value" : "application/vnd.hal+json",
+        "value" : "application/hal+json",
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"_id\" : \"09a86ce2-d0db-4e38-a1c9-fb0baa290298\",\n  \"fileName\" : \"invoice_10013.pdf\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"82432abcc2997929f80c567f1664788965df8f8f\",\n  \"length\" : 11967,\n  \"mediaType\" : \"application/pdf\",\n  \"relativeDownloadUrl\" : \"invoice_10013.pdf?hash=82432abcc2997929f80c567f1664788965df8f8f\",\n  \"relativeUrl\" : \"invoice_10013.pdf?hash=82432abcc2997929f80c567f1664788965df8f8f\"\n}",
+      "body" : "{\n  \"_id\" : \"10eed9b5-808e-4150-99d7-f56574f0a6d4\",\n  \"fileName\" : \"invoice_10013.pdf\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"82432abcc2997929f80c567f1664788965df8f8f\",\n  \"length\" : 11967,\n  \"mediaType\" : \"application/pdf\",\n  \"relativeDownloadUrl\" : \"invoice_10013.pdf?hash=82432abcc2997929f80c567f1664788965df8f8f\",\n  \"relativeUrl\" : \"invoice_10013.pdf?hash=82432abcc2997929f80c567f1664788965df8f8f\"\n}",
       "code" : 201
     } ]
   }, {
@@ -10935,11 +10935,11 @@
       },
       "header" : [ {
         "key" : "Content-Type",
-        "value" : "application/vnd.hal+json",
+        "value" : "application/hal+json",
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"_id\" : \"dcd45756-6700-45e1-a96e-cdee37acdbf8\",\n  \"fileName\" : \"serving-temperature.pdf\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"c0e650f3b762d4658e655215c2adfc269dd4c3a5\",\n  \"length\" : 46568,\n  \"mediaType\" : \"application/pdf\",\n  \"relativeDownloadUrl\" : \"serving-temperature.pdf?hash=c0e650f3b762d4658e655215c2adfc269dd4c3a5\",\n  \"relativeUrl\" : \"serving-temperature.pdf?hash=c0e650f3b762d4658e655215c2adfc269dd4c3a5\"\n}",
+      "body" : "{\n  \"_id\" : \"f9d5364d-f249-4425-ac36-c523093a37fb\",\n  \"fileName\" : \"serving-temperature.pdf\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"c0e650f3b762d4658e655215c2adfc269dd4c3a5\",\n  \"length\" : 46568,\n  \"mediaType\" : \"application/pdf\",\n  \"relativeDownloadUrl\" : \"serving-temperature.pdf?hash=c0e650f3b762d4658e655215c2adfc269dd4c3a5\",\n  \"relativeUrl\" : \"serving-temperature.pdf?hash=c0e650f3b762d4658e655215c2adfc269dd4c3a5\"\n}",
       "code" : 201
     }, {
       "id" : "upload-product-attachment-too-big",
@@ -21213,11 +21213,11 @@
       },
       "header" : [ {
         "key" : "Content-Type",
-        "value" : "application/vnd.hal+json",
+        "value" : "application/hal+json",
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"_id\" : \"b7b6d104-a0b2-4ad2-ad81-8e0bbe500f21\",\n  \"fileName\" : \"invoices.pdf\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"443486e17f0262f6cef2b0fde1ea965dd3df5c8f\",\n  \"length\" : 30668,\n  \"mediaType\" : \"application/pdf\",\n  \"relativeDownloadUrl\" : \"invoices.pdf?hash=443486e17f0262f6cef2b0fde1ea965dd3df5c8f\",\n  \"relativeUrl\" : \"invoices.pdf?hash=443486e17f0262f6cef2b0fde1ea965dd3df5c8f\"\n}",
+      "body" : "{\n  \"_id\" : \"72bc6660-567c-434c-94e9-87e3d3c5f051\",\n  \"fileName\" : \"invoices.pdf\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"443486e17f0262f6cef2b0fde1ea965dd3df5c8f\",\n  \"length\" : 30668,\n  \"mediaType\" : \"application/pdf\",\n  \"relativeDownloadUrl\" : \"invoices.pdf?hash=443486e17f0262f6cef2b0fde1ea965dd3df5c8f\",\n  \"relativeUrl\" : \"invoices.pdf?hash=443486e17f0262f6cef2b0fde1ea965dd3df5c8f\"\n}",
       "code" : 201
     } ]
   }, {
@@ -22103,11 +22103,11 @@
       },
       "header" : [ {
         "key" : "Content-Type",
-        "value" : "application/vnd.hal+json",
+        "value" : "application/hal+json",
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"_id\" : \"fcc31abb-48b3-4345-a97b-21f2f9527155\",\n  \"fileName\" : \"rioja-castillo-detail.png\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"height\" : 351,\n  \"length\" : 45327,\n  \"mediaType\" : \"image/png\",\n  \"relativeDownloadUrl\" : \"rioja-castillo-detail.png?hash=48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"relativeUrl\" : \"rioja-castillo-detail.png?hash=48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"width\" : 90\n}",
+      "body" : "{\n  \"_id\" : \"a9506491-0770-426e-bafb-950e10286571\",\n  \"fileName\" : \"rioja-castillo-detail.png\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"height\" : 351,\n  \"length\" : 45327,\n  \"mediaType\" : \"image/png\",\n  \"relativeDownloadUrl\" : \"rioja-castillo-detail.png?hash=48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"relativeUrl\" : \"rioja-castillo-detail.png?hash=48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"width\" : 90\n}",
       "code" : 201
     }, {
       "id" : "upload-epagesui-image-internal",
@@ -22132,11 +22132,11 @@
       },
       "header" : [ {
         "key" : "Content-Type",
-        "value" : "application/vnd.hal+json",
+        "value" : "application/hal+json",
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"_id\" : \"b0ac863d-e730-4331-a0be-6a15ea4e143c\",\n  \"fileName\" : \"yourshop-logo.png\",\n  \"groupName\" : \"shop-slug\",\n  \"hash\" : \"f4e6fbee7f8c2257458818d391187d385623709b\",\n  \"height\" : 456,\n  \"length\" : 33615,\n  \"mediaType\" : \"image/png\",\n  \"relativeDownloadUrl\" : \"yourshop-logo.png?hash=f4e6fbee7f8c2257458818d391187d385623709b\",\n  \"relativeUrl\" : \"yourshop-logo.png?hash=f4e6fbee7f8c2257458818d391187d385623709b\",\n  \"width\" : 544\n}",
+      "body" : "{\n  \"_id\" : \"21b96455-f01a-47a2-a20a-5ac7a396ffae\",\n  \"fileName\" : \"yourshop-logo.png\",\n  \"groupName\" : \"shop-slug\",\n  \"hash\" : \"f4e6fbee7f8c2257458818d391187d385623709b\",\n  \"height\" : 456,\n  \"length\" : 33615,\n  \"mediaType\" : \"image/png\",\n  \"relativeDownloadUrl\" : \"yourshop-logo.png?hash=f4e6fbee7f8c2257458818d391187d385623709b\",\n  \"relativeUrl\" : \"yourshop-logo.png?hash=f4e6fbee7f8c2257458818d391187d385623709b\",\n  \"width\" : 544\n}",
       "code" : 201
     }, {
       "id" : "upload-core-image-unsupported-media-type",
@@ -22244,11 +22244,11 @@
       },
       "header" : [ {
         "key" : "Content-Type",
-        "value" : "application/vnd.hal+json",
+        "value" : "application/hal+json",
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"_id\" : \"6491bb80-1060-4d6d-aac9-222fa560c4f3\",\n  \"fileName\" : \"rioja-castillo-detail.png\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"height\" : 351,\n  \"length\" : 45327,\n  \"mediaType\" : \"image/png\",\n  \"relativeDownloadUrl\" : \"rioja-castillo-detail.png?hash=48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"relativeUrl\" : \"rioja-castillo-detail.png?hash=48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"width\" : 90\n}",
+      "body" : "{\n  \"_id\" : \"ef3d5908-cc1c-4fb1-991c-7f639cc7ca55\",\n  \"fileName\" : \"rioja-castillo-detail.png\",\n  \"groupName\" : \"1438\",\n  \"hash\" : \"48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"height\" : 351,\n  \"length\" : 45327,\n  \"mediaType\" : \"image/png\",\n  \"relativeDownloadUrl\" : \"rioja-castillo-detail.png?hash=48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"relativeUrl\" : \"rioja-castillo-detail.png?hash=48c6b37545a57f1eb3353ba607546c3de25f3f29\",\n  \"width\" : 90\n}",
       "code" : 201
     } ]
   } ],
