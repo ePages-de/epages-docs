@@ -9589,7 +9589,7 @@
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"_embedded\" : {\n    \"payment-method-definitions\" : [ {\n      \"_id\" : \"credit-card\",\n      \"name\" : \"credit-card\",\n      \"referralUriTemplate\" : \"https://example.com/merchants\",\n      \"statusUriTemplate\" : \"https://example.com/merchants/{shopId}/status\",\n      \"disconnectUriTemplate\" : \"https://example.com/merchants/{shopId}/disconnect\",\n      \"createPaymentUriTemplate\" : \"https://example.com/payments\",\n      \"capturePaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/capture\",\n      \"refundPaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/refund\",\n      \"sandbox\" : true,\n      \"workflow\" : \"PAYMENT_ON_BUY\",\n      \"captureWorkflow\" : \"CAPTURE_ON_ORDER\",\n      \"refund\" : \"NO_REFUND\",\n      \"logos\" : [ {\n        \"setName\" : \"official\",\n        \"variant\" : \"STOREFRONT\",\n        \"uri\" : \"https://example.com/static/storefront.png\"\n      } ],\n      \"restrictedToCountries\" : [ \"GB\", \"DE\" ],\n      \"officialName\" : {\n        \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n        \"en-US\" : \"Allow your customers to pay by credit card.\"\n      },\n      \"officialDescription\" : {\n        \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n        \"en-US\" : \"Allow your customers to pay by credit card.\"\n      },\n      \"defaultDescription\" : {\n        \"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\n        \"en-US\" : \"Pay by credit card.\"\n      },\n      \"defaultName\" : {\n        \"de-DE\" : \"Kreditkarte\",\n        \"en-US\" : \"Credit card\"\n      },\n      \"_links\" : {\n        \"self\" : {\n          \"href\" : \"https://system.api.urn/payment-method-definitions/credit-card\"\n        }\n      }\n    } ]\n  },\n  \"_links\" : {\n    \"self\" : {\n      \"href\" : \"https://system.api.urn/payment-method-definitions?page=0&size=20\"\n    }\n  },\n  \"page\" : {\n    \"size\" : 20,\n    \"totalElements\" : 1,\n    \"totalPages\" : 1,\n    \"number\" : 0\n  }\n}",
+      "body" : "{\n  \"_embedded\" : {\n    \"payment-method-definitions\" : [ {\n      \"_id\" : \"credit-card\",\n      \"name\" : \"credit-card\",\n      \"referralUriTemplate\" : \"https://example.com/merchants\",\n      \"statusUriTemplate\" : \"https://example.com/merchants/{shopId}/status\",\n      \"disconnectUriTemplate\" : \"https://example.com/merchants/{shopId}/disconnect\",\n      \"createPaymentUriTemplate\" : \"https://example.com/payments\",\n      \"capturePaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/capture\",\n      \"refundPaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/refund\",\n      \"sandbox\" : true,\n      \"workflow\" : \"PAYMENT_ON_BUY\",\n      \"captureWorkflow\" : \"CAPTURE_ON_ORDER\",\n      \"refund\" : \"NO_REFUND\",\n      \"logos\" : [ {\n        \"setName\" : \"official\",\n        \"variant\" : \"STOREFRONT\",\n        \"uri\" : \"https://example.com/static/storefront.png\"\n      } ],\n      \"restrictedToCountries\" : [ \"GB\", \"DE\" ],\n      \"officialName\" : {\n        \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n        \"en-US\" : \"Allow your customers to pay by credit card.\"\n      },\n      \"officialDescription\" : {\n        \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n        \"en-US\" : \"Allow your customers to pay by credit card.\"\n      },\n      \"defaultDescription\" : {\n        \"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\n        \"en-US\" : \"Pay by credit card.\"\n      },\n      \"defaultName\" : {\n        \"de-DE\" : \"Kreditkarte\",\n        \"en-US\" : \"Credit card\"\n      },\n      \"_links\" : {\n        \"self\" : {\n          \"href\" : \"https://system.api.urn/payment-method-definitions/credit-card\"\n        }\n      }\n    } ]\n  },\n  \"_links\" : {\n    \"self\" : {\n      \"href\" : \"https://system.api.urn/payment-method-definitions?page=0&size=20\"\n    }\n  },\n  \"page\" : {\n    \"number\" : 0,\n    \"size\" : 20,\n    \"totalElements\" : 1,\n    \"totalPages\" : 1\n  }\n}",
       "code" : 200
     } ]
   }, {
@@ -9612,7 +9612,7 @@
       } ],
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"name\": \"credit-card\",\n  \"referralUriTemplate\": \"https://example.com/merchants\",\n  \"statusUriTemplate\": \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\": \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\": \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\": \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\": \"https://example.com/payments/{paymentId}/refund\",\n\"sandbox\": \"true\",\n  \"workflow\": \"PAYMENT_ON_BUY\",\n  \"captureWorkflow\": \"CAPTURE_ON_ORDER\",\n  \"refund\": \"NO_REFUND\",\n  \"logos\": [{\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  }],\n\"officialName\": {\"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n\"en-US\" : \"Allow your customers to pay by credit card.\"\n},\n  \"restrictedToCountries\": [\"DE\", \"GB\"],\n  \"officialDescription\": {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\": {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\": {\"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\"en-US\" : \"Pay by credit card.\"}}",
+        "raw" : "{\n  \"name\" : \"credit-card\",\n  \"referralUriTemplate\" : \"https://example.com/merchants\",\n  \"statusUriTemplate\" : \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\" : \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\" : \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/refund\",\n  \"sandbox\" : \"true\",\n  \"workflow\" : \"PAYMENT_ON_BUY\",\n  \"captureWorkflow\" : \"CAPTURE_ON_ORDER\",\n  \"refund\" : \"NO_REFUND\",\n  \"logos\" : [ {\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  } ],\n  \"officialName\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"restrictedToCountries\" : [ \"GB\", \"DE\" ],\n  \"officialDescription\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\" : {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\" : {\n    \"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\n    \"en-US\" : \"Pay by credit card.\"\n  }\n}",
         "urlencoded" : [ ]
       }
     },
@@ -9633,7 +9633,7 @@
         } ],
         "body" : {
           "mode" : "raw",
-          "raw" : "{\n  \"name\": \"credit-card\",\n  \"referralUriTemplate\": \"https://example.com/merchants\",\n  \"statusUriTemplate\": \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\": \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\": \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\": \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\": \"https://example.com/payments/{paymentId}/refund\",\n\"sandbox\": \"true\",\n  \"workflow\": \"PAYMENT_ON_BUY\",\n  \"captureWorkflow\": \"CAPTURE_ON_ORDER\",\n  \"refund\": \"NO_REFUND\",\n  \"logos\": [{\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  }],\n\"officialName\": {\"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n\"en-US\" : \"Allow your customers to pay by credit card.\"\n},\n  \"restrictedToCountries\": [\"DE\", \"GB\"],\n  \"officialDescription\": {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\": {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\": {\"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\"en-US\" : \"Pay by credit card.\"}}",
+          "raw" : "{\n  \"name\" : \"credit-card\",\n  \"referralUriTemplate\" : \"https://example.com/merchants\",\n  \"statusUriTemplate\" : \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\" : \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\" : \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/refund\",\n  \"sandbox\" : \"true\",\n  \"workflow\" : \"PAYMENT_ON_BUY\",\n  \"captureWorkflow\" : \"CAPTURE_ON_ORDER\",\n  \"refund\" : \"NO_REFUND\",\n  \"logos\" : [ {\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  } ],\n  \"officialName\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"restrictedToCountries\" : [ \"GB\", \"DE\" ],\n  \"officialDescription\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\" : {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\" : {\n    \"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\n    \"en-US\" : \"Pay by credit card.\"\n  }\n}",
           "urlencoded" : [ ]
         }
       },
@@ -9662,7 +9662,7 @@
         } ],
         "body" : {
           "mode" : "raw",
-          "raw" : "{\n  \"name\": \"credit-card\",\n  \"referralUriTemplate\": \"https://example.com/merchants\",\n  \"statusUriTemplate\": \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\": \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\": \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\": \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\": \"https://example.com/payments/{paymentId}/refund\",\n\"sandbox\": \"true\",\n  \"workflow\": \"PAYMENT_ON_BUY\",\n  \"captureWorkflow\": \"CAPTURE_ON_ORDER\",\n  \"refund\": \"NO_REFUND\",\n  \"logos\": [{\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  }],\n\"officialName\": {\"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n\"en-US\" : \"Allow your customers to pay by credit card.\"\n},\n  \"restrictedToCountries\": [\"DE\", \"GB\"],\n  \"officialDescription\": {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\": {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\": {\"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\"en-US\" : \"Pay by credit card.\"}}",
+          "raw" : "{\n  \"name\" : \"credit-card\",\n  \"referralUriTemplate\" : \"https://example.com/merchants\",\n  \"statusUriTemplate\" : \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\" : \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\" : \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/refund\",\n  \"sandbox\" : \"true\",\n  \"workflow\" : \"PAYMENT_ON_BUY\",\n  \"captureWorkflow\" : \"CAPTURE_ON_ORDER\",\n  \"refund\" : \"NO_REFUND\",\n  \"logos\" : [ {\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  } ],\n  \"officialName\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"restrictedToCountries\" : [ \"GB\", \"DE\" ],\n  \"officialDescription\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\" : {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\" : {\n    \"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\n    \"en-US\" : \"Pay by credit card.\"\n  }\n}",
           "urlencoded" : [ ]
         }
       },
@@ -9691,7 +9691,7 @@
         } ],
         "body" : {
           "mode" : "raw",
-          "raw" : "{\n  \"name\": \"credit-card\",\n  \"referralUriTemplate\": \"https://example.com/merchants\",\n  \"statusUriTemplate\": \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\": \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\": \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\": \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\": \"https://example.com/payments/{paymentId}/refund\",\n\"sandbox\": \"true\",\n  \"workflow\": \"PAYMENT_ON_BUY\",\n  \"captureWorkflow\": \"CAPTURE_ON_ORDER\",\n  \"refund\": \"NO_REFUND\",\n  \"logos\": [{\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  }],\n\"officialName\": {\"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n\"en-US\" : \"Allow your customers to pay by credit card.\"\n},\n  \"restrictedToCountries\": [\"DE\", \"GB\"],\n  \"officialDescription\": {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\": {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\": {\"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\"en-US\" : \"Pay by credit card.\"}}",
+          "raw" : "{\n  \"name\" : \"credit-card\",\n  \"referralUriTemplate\" : \"https://example.com/merchants\",\n  \"statusUriTemplate\" : \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\" : \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\" : \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/refund\",\n  \"sandbox\" : \"true\",\n  \"workflow\" : \"PAYMENT_ON_BUY\",\n  \"captureWorkflow\" : \"CAPTURE_ON_ORDER\",\n  \"refund\" : \"NO_REFUND\",\n  \"logos\" : [ {\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  } ],\n  \"officialName\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"restrictedToCountries\" : [ \"GB\", \"DE\" ],\n  \"officialDescription\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\" : {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\" : {\n    \"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\n    \"en-US\" : \"Pay by credit card.\"\n  }\n}",
           "urlencoded" : [ ]
         }
       },
@@ -9724,7 +9724,7 @@
       } ],
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"name\": \"credit-card-updated\",\n  \"referralUriTemplate\": \"https://example.com/merchants\",\n  \"statusUriTemplate\": \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\": \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\": \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\": \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\": \"https://example.com/payments/{paymentId}/refund\",\n  \"workflow\": \"PAYMENT_ON_SELECTION\",\n  \"captureWorkflow\": \"CAPTURE_ON_DEMAND\",\n  \"refund\": \"NO_REFUND\",\n  \"logos\": [{\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  }],\n\"officialName\": {\"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n\"en-US\" : \"Allow your customers to pay by credit card.\"\n},\n  \"restrictedToCountries\": [\"DE\", \"GB\"],\n  \"officialDescription\": {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\": {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\": {\"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\"en-US\" : \"Pay by credit card.\"}}",
+        "raw" : "{\n  \"name\" : \"credit-card-updated\",\n  \"referralUriTemplate\" : \"https://example.com/merchants\",\n  \"statusUriTemplate\" : \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\" : \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\" : \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/refund\",\n  \"workflow\" : \"PAYMENT_ON_SELECTION\",\n  \"captureWorkflow\" : \"CAPTURE_ON_DEMAND\",\n  \"refund\" : \"NO_REFUND\",\n  \"logos\" : [ {\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  } ],\n  \"officialName\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"restrictedToCountries\" : [ \"GB\", \"DE\" ],\n  \"officialDescription\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\" : {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\" : {\n    \"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\n    \"en-US\" : \"Pay by credit card.\"\n  }\n}",
         "urlencoded" : [ ]
       }
     },
@@ -9745,7 +9745,7 @@
         } ],
         "body" : {
           "mode" : "raw",
-          "raw" : "{\n  \"name\": \"credit-card-updated\",\n  \"referralUriTemplate\": \"https://example.com/merchants\",\n  \"statusUriTemplate\": \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\": \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\": \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\": \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\": \"https://example.com/payments/{paymentId}/refund\",\n  \"workflow\": \"PAYMENT_ON_SELECTION\",\n  \"captureWorkflow\": \"CAPTURE_ON_DEMAND\",\n  \"refund\": \"NO_REFUND\",\n  \"logos\": [{\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  }],\n\"officialName\": {\"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n\"en-US\" : \"Allow your customers to pay by credit card.\"\n},\n  \"restrictedToCountries\": [\"DE\", \"GB\"],\n  \"officialDescription\": {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\": {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\": {\"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\"en-US\" : \"Pay by credit card.\"}}",
+          "raw" : "{\n  \"name\" : \"credit-card-updated\",\n  \"referralUriTemplate\" : \"https://example.com/merchants\",\n  \"statusUriTemplate\" : \"https://example.com/merchants/{shopId}/status\",\n  \"disconnectUriTemplate\" : \"https://example.com/merchants/{shopId}/disconnect\",\n  \"createPaymentUriTemplate\" : \"https://example.com/payments\",\n  \"capturePaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/capture\",\n  \"refundPaymentUriTemplate\" : \"https://example.com/payments/{paymentId}/refund\",\n  \"workflow\" : \"PAYMENT_ON_SELECTION\",\n  \"captureWorkflow\" : \"CAPTURE_ON_DEMAND\",\n  \"refund\" : \"NO_REFUND\",\n  \"logos\" : [ {\n    \"setName\" : \"official\",\n    \"variant\" : \"STOREFRONT\",\n    \"uri\" : \"https://example.com/static/storefront.png\"\n  } ],\n  \"officialName\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"restrictedToCountries\" : [ \"GB\", \"DE\" ],\n  \"officialDescription\" : {\n    \"de-DE\" : \"Ermögliche deinen Kunden, mit Kreditkarte zu bezahlen.\",\n    \"en-US\" : \"Allow your customers to pay by credit card.\"\n  },\n  \"defaultName\" : {\n    \"de-DE\" : \"Kreditkarte\",\n    \"en-US\" : \"Credit card\"\n  },\n  \"defaultDescription\" : {\n    \"de-DE\" : \"Bezahlen Sie mit Kreditkarte.\",\n    \"en-US\" : \"Pay by credit card.\"\n  }\n}",
           "urlencoded" : [ ]
         }
       },
@@ -9870,7 +9870,7 @@
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"errorId\" : \"payment-method-definition-missing-locale\",\n  \"details\" : { },\n  \"message\" : \"Payment method definition testPMD is not localized for locale de-AT needed by shop b445a98b-68c8-4636-a853-2c8e6eb1929f\",\n  \"traceId\" : null\n}",
+      "body" : "{\n  \"errorId\" : \"payment-method-definition-missing-locale\",\n  \"details\" : { },\n  \"message\" : \"Payment method definition testPMD is not localized for locale de-AT needed by shop b8280ad6-3866-4cad-a151-d44185c54373\",\n  \"traceId\" : null\n}",
       "code" : 409
     }, {
       "id" : "create-payment-method-payment-method-unique-violation",
@@ -10326,7 +10326,7 @@
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"ready\" : true,\n  \"details\" : {\n    \"accountId\" : \"4e4be16e-cce3-4678-ac3f-ad4821c80ef4\"\n  },\n  \"_links\" : {\n    \"self\" : {\n      \"href\" : \"https://yourshop.api.urn/payment-signup/merchant-accounts/credit-card\"\n    },\n    \"generate-referral-uri\" : {\n      \"href\" : \"https://yourshop.api.urn/payment-signup/referrals/credit-card\"\n    },\n    \"disconnect\" : {\n      \"href\" : \"https://yourshop.api.urn/payment-signup/merchant-accounts/credit-card\"\n    }\n  }\n}",
+      "body" : "{\n  \"_links\" : {\n    \"self\" : {\n      \"href\" : \"https://yourshop.api.urn/payment-signup/merchant-accounts/credit-card\"\n    },\n    \"generate-referral-uri\" : {\n      \"href\" : \"https://yourshop.api.urn/payment-signup/referrals/credit-card\"\n    },\n    \"disconnect\" : {\n      \"href\" : \"https://yourshop.api.urn/payment-signup/merchant-accounts/credit-card\"\n    }\n  },\n  \"ready\" : true,\n  \"details\" : {\n    \"accountId\" : \"2798dffb-71ca-45b4-8fe2-7cd0a3e73051\"\n  }\n}",
       "code" : 200
     } ]
   }, {
@@ -10349,7 +10349,7 @@
       } ],
       "body" : {
         "mode" : "raw",
-        "raw" : "{ \"referralReturnUri\": \"https://cornershop.beyondshop.cloud/cockpit\" }",
+        "raw" : "{\n  \"referralReturnUri\" : \"https://cornershop.beyondshop.cloud/cockpit\"\n}",
         "urlencoded" : [ ]
       }
     },
@@ -10370,7 +10370,7 @@
         } ],
         "body" : {
           "mode" : "raw",
-          "raw" : "{ \"referralReturnUri\": \"https://cornershop.beyondshop.cloud/cockpit\" }",
+          "raw" : "{\n  \"referralReturnUri\" : \"https://cornershop.beyondshop.cloud/cockpit\"\n}",
           "urlencoded" : [ ]
         }
       },
@@ -10380,7 +10380,7 @@
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"referralUri\" : \"http://example.com/referral\",\n  \"_links\" : {\n    \"self\" : {\n      \"href\" : \"https://yourshop.api.urn/payment-signup/referrals/credit-card\"\n    },\n    \"referral\" : {\n      \"href\" : \"http://example.com/referral\"\n    }\n  }\n}",
+      "body" : "{\n  \"_links\" : {\n    \"self\" : {\n      \"href\" : \"https://yourshop.api.urn/payment-signup/referrals/credit-card\"\n    },\n    \"referral\" : {\n      \"href\" : \"http://example.com/referral\"\n    }\n  },\n  \"referralUri\" : \"http://example.com/referral\"\n}",
       "code" : 200
     } ]
   }, {
@@ -10471,7 +10471,7 @@
       } ],
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"approvalFailureType\": \"API_FAILURE\",\n  \"recommendedUserAction\": \"RETRY\",\n  \"paymentErrorCode\": \"payment-app-specific-error-code\",\n  \"paymentErrorMessage\": \"An error message explaining the payment app specific error situation.\"\n}",
+        "raw" : "{\n  \"approvalFailureType\" : \"API_FAILURE\",\n  \"recommendedUserAction\" : \"RETRY\",\n  \"paymentErrorCode\" : \"payment-app-specific-error-code\",\n  \"paymentErrorMessage\" : \"An error message explaining the payment app specific error situation.\"\n}",
         "urlencoded" : [ ]
       }
     },
@@ -10492,7 +10492,7 @@
         } ],
         "body" : {
           "mode" : "raw",
-          "raw" : "{\n  \"approvalFailureType\": \"API_FAILURE\",\n  \"recommendedUserAction\": \"RETRY\",\n  \"paymentErrorCode\": \"payment-app-specific-error-code\",\n  \"paymentErrorMessage\": \"An error message explaining the payment app specific error situation.\"\n}",
+          "raw" : "{\n  \"approvalFailureType\" : \"API_FAILURE\",\n  \"recommendedUserAction\" : \"RETRY\",\n  \"paymentErrorCode\" : \"payment-app-specific-error-code\",\n  \"paymentErrorMessage\" : \"An error message explaining the payment app specific error situation.\"\n}",
           "urlencoded" : [ ]
         }
       },
@@ -10525,7 +10525,7 @@
       } ],
       "body" : {
         "mode" : "raw",
-        "raw" : "{\"paymentStatus\":\"APPROVED\",\"externalPaymentId\":\"transaction4BB6E5724E43479F99368D7D28439180\",\"externalPaymentUri\":\"https://example.com/transactions/transaction4BB6E5724E43479F99368D7D28439180\",\"message\":\"For some transactions that are only preauthorized (to be captured later) there is a timeframe until the authorization expires.\"}",
+        "raw" : "{\n  \"paymentStatus\" : \"APPROVED\",\n  \"externalPaymentId\" : \"transaction7C824D6985BD44D4A1E7E504D1C9B6F3\",\n  \"externalPaymentUri\" : \"https://example.com/transactions/transaction7C824D6985BD44D4A1E7E504D1C9B6F3\",\n  \"message\" : \"For some transactions that are only preauthorized (to be captured later) there is a timeframe until the authorization expires.\"\n}",
         "urlencoded" : [ ]
       }
     },
@@ -10546,7 +10546,7 @@
         } ],
         "body" : {
           "mode" : "raw",
-          "raw" : "{\"paymentStatus\":\"APPROVED\",\"externalPaymentId\":\"transaction4BB6E5724E43479F99368D7D28439180\",\"externalPaymentUri\":\"https://example.com/transactions/transaction4BB6E5724E43479F99368D7D28439180\",\"message\":\"For some transactions that are only preauthorized (to be captured later) there is a timeframe until the authorization expires.\"}",
+          "raw" : "{\n  \"paymentStatus\" : \"APPROVED\",\n  \"externalPaymentId\" : \"transaction7C824D6985BD44D4A1E7E504D1C9B6F3\",\n  \"externalPaymentUri\" : \"https://example.com/transactions/transaction7C824D6985BD44D4A1E7E504D1C9B6F3\",\n  \"message\" : \"For some transactions that are only preauthorized (to be captured later) there is a timeframe until the authorization expires.\"\n}",
           "urlencoded" : [ ]
         }
       },
@@ -10556,7 +10556,7 @@
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"paymentStatus\" : \"APPROVED\",\n  \"externalPaymentId\" : \"transaction4BB6E5724E43479F99368D7D28439180\",\n  \"externalPaymentUri\" : \"https://example.com/transactions/transaction4BB6E5724E43479F99368D7D28439180\",\n  \"message\" : \"For some transactions that are only preauthorized (to be captured later) there is a timeframe until the authorization expires.\"\n}",
+      "body" : "{\n  \"externalPaymentId\" : \"transaction7C824D6985BD44D4A1E7E504D1C9B6F3\",\n  \"externalPaymentUri\" : \"https://example.com/transactions/transaction7C824D6985BD44D4A1E7E504D1C9B6F3\",\n  \"message\" : \"For some transactions that are only preauthorized (to be captured later) there is a timeframe until the authorization expires.\",\n  \"paymentStatus\" : \"APPROVED\"\n}",
       "code" : 200
     } ]
   }, {
@@ -20486,7 +20486,7 @@
         "disabled" : false
       } ],
       "cookie" : [ ],
-      "body" : "{\n  \"shopId\" : \"13761222-919f-4886-b36a-49ae2dbcc8e5\"\n}",
+      "body" : "{\n  \"shopId\" : \"ddf414c0-d0d3-431d-bde2-d4cb6982253d\"\n}",
       "code" : 200
     } ]
   }, {
